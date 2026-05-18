@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Hero beauty placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2E2420"/><stop offset=".45" stop-color="#A8616A"/><stop offset="1" stop-color="#F5D4DC"/></linearGradient>
+    <radialGradient id="light" cx=".72" cy=".35" r=".48"><stop stop-color="#FFF8F1" stop-opacity=".95"/><stop offset=".48" stop-color="#F2D8BD" stop-opacity=".4"/><stop offset="1" stop-color="#2E2420" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#light)"/>
+  <circle cx="1130" cy="410" r="210" fill="#DAB8A6"/>
+  <path fill="#191616" d="M934 398c48-170 232-259 393-176 82 42 142 119 160 209 10 50 6 103-12 151-88-64-188-99-300-101-98-2-179 20-241 62-18-45-18-95 0-145Z"/>
+  <path fill="#FFF8F1" d="M960 520c116-79 310-71 444 16-26 164-114 275-243 275-124 0-205-115-201-291Z"/>
+  <path fill="#A8616A" d="M1093 677c54 24 117 23 172-1-22 44-52 66-88 66-35 0-63-21-84-65Z"/>
+  <text x="110" y="790" fill="#FFF8F1" font-family="Georgia, serif" font-size="78" font-weight="700">Bliss Beauty Plus</text>
+  <text x="115" y="855" fill="#F2D8BD" font-family="Arial, sans-serif" font-size="28" letter-spacing="8">INSTAGRAM HERO MEDIA PLACEHOLDER</text>
+</svg>
